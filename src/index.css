@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Pixel-art nítido ao escalar o canvas */
+canvas {
+	image-rendering: pixelated;
+}
+
+html, body, #root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  overflow: hidden;
+  background-color: #0b1220; /* slate-900 */
+}
